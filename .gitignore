@@ -220,3 +220,4 @@ __marimo__/
 /output.csv
 CS2_Demos/*
 !CS2_Demos/.gitkeep
+.vscode/*
