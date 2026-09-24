@@ -218,6 +218,7 @@ __marimo__/
 .streamlit/secrets.toml
 
 /output.csv
-CS2_Demos/*
+CS2_Demos
+Parsed_Files/*
 !CS2_Demos/.gitkeep
 .vscode/*
