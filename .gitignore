@@ -219,6 +219,12 @@ __marimo__/
 
 /output.csv
 CS2_Demos
-Parsed_Files/*
 !CS2_Demos/.gitkeep
+
+Parsed_Files/**
+!Parsed_Files/**/
+!Parsed_Files/**/.gitkeep
+
+Parsed_Files/Baseline/.gitkeep
+Parsed_Files/Instance/.gitkeep
 .vscode/*
